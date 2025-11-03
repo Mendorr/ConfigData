@@ -1,0 +1,2 @@
+# ConfigData
+Servidor de configuraciones
